@@ -1,0 +1,30 @@
+name: Fetch RicksClips assets
+on:
+  workflow_dispatch:
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download assets
+        run: |
+          set -e
+          BASE=https://ricksclips-kit.spru.site
+          curl -fsSL $BASE/MASTER_ALGORITHM_RIKSCLIPS.pdf -o MASTER_ALGORITHM_RIKSCLIPS.pdf
+          mkdir -p reference_sheets scripts
+          curl -fsSL $BASE/scripts/measure_shots_lighting.py.txt -o scripts/measure_shots_lighting.py
+          curl -fsSL $BASE/scripts/build_pdf.py.txt -o scripts/build_pdf.py
+          curl -fsSL $BASE/index.html -o /tmp/index.html
+          grep -o 'sheets/[^"]*_sheet.jpg' /tmp/index.html | sort -u | while read p; do
+            curl -fsSL "$BASE/$p" -o "reference_sheets/$(basename $p)"
+          done
+          ls -la reference_sheets | head
+      - name: Commit
+        run: |
+          git config user.name "spru-bot"
+          git config user.email "spru-bot@users.noreply.github.com"
+          git add -A
+          git diff --staged --quiet || git commit -m "Add full RicksClips kit: PDF, 20 reference sheets, scripts"
+          git push
