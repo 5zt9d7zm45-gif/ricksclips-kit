@@ -1,0 +1,28 @@
+{
+  "title": "example_flying_thunder",
+  "characters": {
+    "Hero": {
+      "description": "a medieval gunner in a red coat and black top hat",
+      "image": null
+    }
+  },
+  "shots": [
+    {
+      "id": "01_hook",
+      "seconds": 4,
+      "scene": "a muddy 15th-century siege camp at night, a huge bronze cannon on a wooden carriage, campfires and smoke",
+      "light": "a single warm campfire",
+      "character": "Hero",
+      "pose": "standing next to the cannon, looking at it, cut off at the knees by the terrain",
+      "camera": "static camera, very slow push-in, embers and smoke drifting"
+    },
+    {
+      "id": "02_wide",
+      "seconds": 6,
+      "scene": "stone castle walls on a hill under a dark blue night sky with an orange glow from fires",
+      "light": "distant fires on the walls",
+      "character": null,
+      "camera": "slow parallax pan left, fog moving"
+    }
+  ]
+}
