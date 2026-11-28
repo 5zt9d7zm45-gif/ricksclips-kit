@@ -36,6 +36,17 @@ cd ricksclips-kit
 
 Затем в Клоде: «прочитай MASTER_ALGORITHM.md, изучи reference_sheets/ и сделай ролик на тему X».
 
+### Вариант 3. Без GitHub вообще (самый быстрый)
+
+Репозиторий публичный, так что Claude может забрать всё сам по ссылкам:
+
+- PDF спецификации с референсами: https://raw.githubusercontent.com/5zt9d7zm45-gif/ricksclips-kit/main/MASTER_ALGORITHM_RIKSCLIPS.pdf
+- Текст спецификации: https://raw.githubusercontent.com/5zt9d7zm45-gif/ricksclips-kit/main/MASTER_ALGORITHM.md
+- Инструкция для Claude Code: https://raw.githubusercontent.com/5zt9d7zm45-gif/ricksclips-kit/main/CLAUDE.md
+- Один контактный лист (заменить номер и id): https://raw.githubusercontent.com/5zt9d7zm45-gif/ricksclips-kit/main/reference_sheets/01_R-mWVMM-LAs_sheet.jpg
+
+В чате Claude напиши: «Скачай и изучи https://raw.githubusercontent.com/5zt9d7zm45-gif/ricksclips-kit/main/CLAUDE.md и PDF по ссылке из него, затем сделай ролик на тему X».
+
 ## Ключевые параметры (измерено по 20 роликам)
 
 - 1080×1920 @ 30 fps, длительность 56–78 с (медиана 63 с)
